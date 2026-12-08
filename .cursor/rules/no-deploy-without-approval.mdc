@@ -1,0 +1,31 @@
+---
+description: Never deploy or push to any branch without explicit user approval
+alwaysApply: true
+---
+
+# Never Deploy Without Explicit Approval
+
+**Do not run `git push`, `npm run publish-to-web`, `./publish.sh`, or any other deployment command without first showing the changes and receiving explicit confirmation from Simon.**
+
+## Required workflow
+
+1. Make and test changes locally
+2. Show a summary of what changed and ask: "Ready to push — shall I deploy this?"
+3. Wait for a clear "yes", "go ahead", "deploy it", or equivalent
+4. Only then run `git push` or any publish command
+
+## What counts as deploying
+
+- `git push` to any branch (including `main`)
+- `npm run publish-to-web` / `./publish.sh`
+- Any CI-triggering push
+
+## What does NOT require approval
+
+- Local builds (`npm run build`, `npm run serve`)
+- Local commits (`git add`, `git commit`) — committing locally is fine; pushing is not
+- File edits, running the dev server, running tests
+
+## Why
+
+Pushing `main` triggers GitHub Actions and deploys to `rosenqvist.xyz` immediately. Simon needs to review changes before they go live.
