@@ -29,3 +29,9 @@ yarn-error.log*
 .env.test.local
 .env.production.local
 .pending/
+
+# Local product / design context (not for GitHub)
+.docs/
+PRODUCT.md
+DESIGN.md
+.impeccable/
