@@ -16,7 +16,7 @@
     <link rel="icon" type="image/svg+xml" href="/public/images/favicon.svg">
 
     <!-- Open Graph Meta Tags -->
-    {% set ogImage = image or '/public/images/favicon.svg' %}
+    {% set ogImage = image or '/public/images/og-default.png' %}
     <meta property="og:title" content="{{ title or metadata.title }} | Simon Rosenqvist">
     <meta property="og:description" content="{{ description or metadata.description }}">
     <meta property="og:image" content="{{ ogImage | absoluteUrl(metadata.url) }}">
@@ -39,6 +39,7 @@
 </head>
 
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <header>
         <nav class="navbar-container">
             {% include "components/navbar.html" %}
@@ -50,7 +51,7 @@
         {% endif %}
     </header>
 
-    <main>
+    <main id="main-content">
         {{ content | safe }}
     </main>
 

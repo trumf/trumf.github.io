@@ -26,7 +26,7 @@ description: "Simon Rosenqvist — design leader working across product design, 
     {% set featured = posts | first %}
 
     <h2 class="section-label">Latest</h2>
-    <a href="{{ featured.url }}" class="post-feature">
+    <a href="{{ featured.url }}" class="post-feature" aria-label="{{ featured.data.title }}" aria-describedby="featured-post-desc">
       {% if featured.data.image %}
       <div class="post-feature-image">
         <img src="{{ featured.data.image }}" alt="{{ featured.data.imageAlt }}" loading="eager">
@@ -45,7 +45,7 @@ description: "Simon Rosenqvist — design leader working across product design, 
         {% if featured.data.description %}
         <p class="post-feature-description">{{ featured.data.description }}</p>
         {% endif %}
-        <span class="post-read-more">Read the post</span>
+        <span class="post-read-more" aria-hidden="true">Read the post</span>
       </div>
     </a>
 

@@ -42,6 +42,11 @@ export default function (eleventyConfig) {
   //   return `https://rosenqvist.design${url}`;
   // });
 
+  // String startsWith helper for active nav detection
+  eleventyConfig.addFilter("startsWith", function (str, prefix) {
+    return String(str).startsWith(prefix);
+  });
+
   // Add dateToISO filter
   eleventyConfig.addFilter("dateToISO", function (date) {
     return new Date(date).toISOString().split("T")[0];
