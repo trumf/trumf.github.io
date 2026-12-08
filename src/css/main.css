@@ -721,7 +721,7 @@ svg {
 
 @media (prefers-color-scheme: dark) {
   .hero-text .about__contact img,
-  .contact-icon img {
+  .contact-icon img:not([src*="rss"]):not([src*="mastodon"]) {
     filter: brightness(0) invert(1);
   }
 }
@@ -1470,27 +1470,6 @@ button:focus-visible {
 
 /* ------- navbar ------- */
 
-/* Skip-to-content link (accessibility, WCAG 2.4.1) */
-.skip-link {
-  position: absolute;
-  left: -9999px;
-  top: 1rem;
-  z-index: 9999;
-  background: var(--bg-card);
-  color: var(--text-primary);
-  padding: 0.5rem 1rem;
-  text-decoration: none;
-  font-size: var(--text-sm);
-  border: 1px solid var(--card-border);
-  border-radius: var(--border-radius-sm);
-}
-
-.skip-link:focus {
-  left: 1rem;
-  outline: 2px solid var(--color-primary);
-  outline-offset: 2px;
-}
-
 .navbar-container {
   width: 100%;
   z-index: 100;
@@ -1548,7 +1527,7 @@ a.nav-brand:hover {
 .navbar-nav a[aria-current="page"] {
   font-weight: var(--font-weight-medium);
   text-decoration: underline !important;
-  text-decoration-color: var(--color-primary) !important;
+  text-decoration-color: currentColor !important;
   text-underline-offset: 3px;
 }
 
