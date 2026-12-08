@@ -39,6 +39,7 @@
 </head>
 
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <header>
         <nav class="navbar-container">
             <!-- Navbar Component -->
@@ -46,7 +47,7 @@
     <a href="/" class="nav-brand">Rosenqvist</a>
 
     <ul class="navbar-nav">
-        <li class="nav-item"><a href="/" class="nav-link">Blog</a></li>
+        <li class="nav-item"><a href="/" class="nav-link" aria-current="page">Blog</a></li>
         <li class="nav-item"><a href="/work/" class="nav-link">Work</a></li>
         <li class="nav-item"><a href="/about/" class="nav-link">About</a></li>
     </ul>
@@ -56,7 +57,7 @@
         
     </header>
 
-    <main>
+    <main id="main-content">
         
 <article class="section_padding">
     <div class="section_content">
@@ -121,7 +122,8 @@
             LinkedIn
         </a>
         <a class="contact-icon nav-link" href="https://mastodon.social/@amalgam_" target="_blank">
-            <img src="/public/images/mastodon-logo-purple.svg" alt="Mastodon" />
+            <img src="/public/images/mastodon-logo-purple.svg" alt="Mastodon"
+                style="width: 24px; height: 24px; filter: brightness(0) invert(1);" />
             Mastodon
         </a>
         <a class="contact-icon nav-link" href="/feed.xml" target="_blank">
@@ -132,7 +134,7 @@
     </div>
 
     <div class="copyright">
-        <p style="white-space: nowrap">©2025, Simon Rosenqvist</p>
+        <p style="white-space: nowrap">©2026, Simon Rosenqvist</p>
         <a href="https://librecounter.org/referer/show" target="_blank">
             <img src="https://librecounter.org/outline-white.svg" referrerpolicy="unsafe-url"
                 style="width: 32px; height: 32px" />
